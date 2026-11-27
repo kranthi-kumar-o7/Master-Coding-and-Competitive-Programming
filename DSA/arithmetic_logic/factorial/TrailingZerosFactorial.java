@@ -1,0 +1,16 @@
+
+import java.util.*;
+
+class TrailingZerosFactorial {
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter a number");
+        int n = sc.nextInt();
+        int c = 0;
+        for (int i = 5; n / i >= 1; i = i * 5) {
+            c = c + n / i;
+        }
+        System.out.println("Trailing zeros are " + c);
+    }
+}

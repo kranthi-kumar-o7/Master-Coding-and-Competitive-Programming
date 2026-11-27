@@ -1,0 +1,2 @@
+Enter a number
+No of set bits 2
